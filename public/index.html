@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,maximum-scale=1">
+<title>Larping</title>
+<meta name="theme-color" content="#1c0b16">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icon-192.png">
+<link rel="apple-touch-icon" href="/icon-180.png">
+<link rel="preload" href="/fonts/prata-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header><b class="logo">Larping</b><span id="coins" class="pill" hidden></span><button id="lang" class="pill">EN</button></header>
+<main>
+  <section id="s-start">
+    <div class="hero">
+      <h1 data-t="tagline"></h1>
+      <p data-t="how"></p>
+    </div>
+    <input id="name" maxlength="16" autocomplete="nickname" data-ph="nick">
+    <label class="check"><input type="checkbox" id="adult"><span data-t="rules"></span></label>
+    <button class="gold" id="enter" data-t="enter" disabled></button>
+  </section>
+
+  <section id="s-lobby" hidden>
+    <div class="member">
+      <span class="member-brand">Larping</span>
+      <span id="myRank" class="member-rank"></span>
+      <b id="myName"></b>
+      <small id="myStats"></small>
+    </div>
+    <button class="gold" id="find" data-t="find"></button>
+    <div class="row"><input id="room" maxlength="8" data-ph="code"><button id="join" data-t="join"></button></div>
+    <button class="plain" id="topBtn" data-t="top"></button>
+    <ol id="topList"></ol>
+    <button class="plain" id="install" hidden data-t="install"></button>
+  </section>
+
+  <section id="s-wait" hidden><div class="seal"></div><h2 data-t="searching"></h2><small id="roomHint"></small><button id="cancel" data-t="cancel"></button></section>
+
+  <section id="s-match" hidden>
+    <figure class="foe"><video id="remote" autoplay playsinline></video><figcaption id="capFoe"></figcaption></figure>
+    <figure class="mine"><video id="local" autoplay playsinline muted></video><figcaption id="capMe"></figcaption><button id="flip" class="pill" data-t="flip"></button></figure>
+    <div id="timer">45</div>
+    <div id="court" hidden><div class="seal"></div><h2 data-t="court"></h2><small data-t="deciding"></small></div>
+    <div class="dock">
+      <div id="reacts"></div>
+      <div class="row"><button id="leave" class="plain" data-t="leave"></button><button id="report" class="plain" data-t="report"></button></div>
+    </div>
+  </section>
+
+  <section id="s-result" hidden>
+    <h1 id="resTitle"></h1>
+    <div class="verdict me"><small data-t="you"></small><b id="scoreMe"></b><p id="sayMe"></p></div>
+    <div class="verdict"><small data-t="foe"></small><b id="scoreFoe"></b><p id="sayFoe"></p></div>
+    <div id="resReward"></div>
+    <button class="gold" id="again" data-t="again"></button>
+    <button class="plain" id="home" data-t="home"></button>
+  </section>
+</main>
+<div id="toast" role="status" hidden></div>
+<footer>Разработано gDev</footer>
+<script type="module" src="/app.js"></script>
+</body>
+</html>

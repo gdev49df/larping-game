@@ -1,0 +1,28 @@
+export const T = {
+  ru: {
+    tagline: 'Покажи, что у тебя круто', how: '45 секунд камеры против соперника. Победителя выбирает ИИ-судья.',
+    nick: 'Твой ник', rules: 'Мне есть 18. Я не показываю наготу, чужих людей без согласия, документы и банковские карты. Кадры с моей камеры отправляются ИИ для оценки.',
+    enter: 'Войти в зал суда', find: 'Найти соперника', code: 'Код комнаты', join: 'С другом', top: 'Топ игроков', install: 'Установить приложение',
+    searching: 'Ищем соперника…', roomHint: 'Друг должен ввести тот же код: ', cancel: 'Отмена', court: 'Суд идёт…', deciding: 'ИИ-судья изучает улики',
+    leave: 'Выйти', report: 'Жалоба', you: 'Ты', foe: 'Соперник', again: 'Новый матч', flip: 'Камера', home: 'В лобби',
+    win: 'Ты победил', lose: 'Ты проиграл', draw: 'Ничья', pts: 'очков', coins: 'монет', wins: 'побед', games: 'матчей',
+    foeleft: 'Соперник вышел из матча', quit: 'Ты вышел из матча: −40 очков', void: 'Суд не состоялся, очки не изменились',
+    unsafe: 'Матч отменён из-за запрещённого содержимого', banned: 'Аккаунт заблокирован', replaced: 'Игра открыта в другой вкладке',
+    nocam: 'Нет доступа к камере. Разреши его в настройках браузера.', offline: 'Нет связи с сервером',
+    confirmLeave: 'Выйти? Ты потеряешь 40 очков.', confirmReport: 'Пожаловаться и выйти из матча?', novideo: 'Не удалось соединить видео',
+    ranks: ['Новичок', 'Бронза', 'Серебро', 'Золото', 'Алмаз'],
+  },
+  en: {
+    tagline: 'Show what you’ve got', how: '45 seconds on camera against a rival. An AI judge picks the winner.',
+    nick: 'Your nickname', rules: 'I am 18 or older. I will not show nudity, other people without consent, documents or bank cards. Frames from my camera are sent to AI for scoring.',
+    enter: 'Enter the court', find: 'Find a rival', code: 'Room code', join: 'With a friend', top: 'Leaderboard', install: 'Install the app',
+    searching: 'Looking for a rival…', roomHint: 'Your friend must enter the same code: ', cancel: 'Cancel', court: 'Court in session…', deciding: 'The AI judge is reviewing the evidence',
+    leave: 'Leave', report: 'Report', you: 'You', foe: 'Rival', again: 'New match', flip: 'Flip', home: 'Lobby',
+    win: 'You won', lose: 'You lost', draw: 'Draw', pts: 'pts', coins: 'coins', wins: 'wins', games: 'matches',
+    foeleft: 'Your rival left the match', quit: 'You left the match: −40 pts', void: 'No verdict this time, your points are unchanged',
+    unsafe: 'Match cancelled: prohibited content', banned: 'Account banned', replaced: 'The game is open in another tab',
+    nocam: 'No camera access. Allow it in your browser settings.', offline: 'No connection to the server',
+    confirmLeave: 'Leave? You will lose 40 pts.', confirmReport: 'Report and leave the match?', novideo: 'Could not connect the video',
+    ranks: ['Rookie', 'Bronze', 'Silver', 'Gold', 'Diamond'],
+  },
+};
